@@ -45,18 +45,8 @@ alt_url: /
 <section class="home-section" id="news" markdown="1">
 
 # 🔥 新闻
-- *2026.12*: &nbsp; 一篇关于遥感变化检测的论文被 AAAI 2027（CCF-A）接收。
-- *2026.08*: &nbsp; 一篇关于遥感场景图生成的论文被 IEEE TGRS 接收。
-- *2026.08*: &nbsp; 一篇论文被 IEEE JSTARS 接收。
-- *2026.07*: &nbsp; 一篇论文被 IEEE TGRS 接收。
-- *2026.05*: &nbsp; 一篇论文被 IEEE TGRS 接收。
-- *2025.12*: &nbsp; 一篇论文被 IEEE TCSVT 接收。
-- *2024.12*: &nbsp; 一篇论文被 The Visual Computer 接收。
-- *2023.05*: &nbsp; 一篇关于层次化场景图生成（SGoI）的论文被 IJCV 接收。
-- *2022.07*: &nbsp; 一篇论文被《中国科学：信息科学》接收。
-- *2021.07*: &nbsp; 一篇关于场景图生成和图像描述的论文被 ICCV 2021 接收。
-- *2020.07*: &nbsp; 一篇关于层次化场景图生成的论文被 ECCV 2020 接收。
-- *2019.03*: &nbsp; 一篇关于视觉关系检测的论文被 CVPR 2019 接收。
+
+{% include home-news.html %}
 
 </section>
 

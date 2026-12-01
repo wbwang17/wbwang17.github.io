@@ -1,0 +1,5 @@
+<ul>
+{% for item in site.data.news %}
+  <li><em>{{ item.published_at | slice: 0, 7 | replace: '-', '.' }}</em>: &nbsp; {{ item[page.lang] | escape }} <span class="wiki-new-badge" data-published-at="{{ item.published_at }}T00:00:00+08:00" data-news role="img" aria-label="{% if page.lang == 'zh' %}最新新闻{% else %}New announcement{% endif %}" hidden>NEW</span></li>
+{% endfor %}
+</ul>

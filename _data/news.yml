@@ -1,0 +1,48 @@
+# Use the publication date in Beijing time. Month-only archive entries start on the 1st.
+- published_at: "2026-12-01"
+  en: "A paper on change detection in remote sensing imagery has been accepted at AAAI 2027 (CCF-A)."
+  zh: "一篇关于遥感变化检测的论文被 AAAI 2027（CCF-A）接收。"
+
+- published_at: "2026-08-01"
+  en: "A paper on remote sensing scene graph generation is accepted by IEEE TGRS."
+  zh: "一篇关于遥感场景图生成的论文被 IEEE TGRS 接收。"
+
+- published_at: "2026-08-01"
+  en: "A paper is accepted by IEEE JSTARS."
+  zh: "一篇论文被 IEEE JSTARS 接收。"
+
+- published_at: "2026-07-01"
+  en: "A paper is accepted by IEEE TGRS."
+  zh: "一篇论文被 IEEE TGRS 接收。"
+
+- published_at: "2026-05-01"
+  en: "A paper is accepted by IEEE TGRS."
+  zh: "一篇论文被 IEEE TGRS 接收。"
+
+- published_at: "2025-12-01"
+  en: "One paper is accepted by IEEE TCSVT."
+  zh: "一篇论文被 IEEE TCSVT 接收。"
+
+- published_at: "2024-12-01"
+  en: "One paper is accepted by The Visual Computer."
+  zh: "一篇论文被 The Visual Computer 接收。"
+
+- published_at: "2023-05-01"
+  en: "One paper on hierarchical SGG (SGoI) is accepted by IJCV."
+  zh: "一篇关于层次化场景图生成（SGoI）的论文被 IJCV 接收。"
+
+- published_at: "2022-07-01"
+  en: "One paper is accepted by SCIENTIA SINICA Informationis."
+  zh: "一篇论文被《中国科学：信息科学》接收。"
+
+- published_at: "2021-07-01"
+  en: "One paper on SGG and image captioning is accepted by ICCV 2021."
+  zh: "一篇关于场景图生成和图像描述的论文被 ICCV 2021 接收。"
+
+- published_at: "2020-07-01"
+  en: "One paper on hierarchical scene graph generation is accepted by ECCV 2020."
+  zh: "一篇关于层次化场景图生成的论文被 ECCV 2020 接收。"
+
+- published_at: "2019-03-01"
+  en: "One paper on visual relationship detection is accepted by CVPR 2019."
+  zh: "一篇关于视觉关系检测的论文被 CVPR 2019 接收。"

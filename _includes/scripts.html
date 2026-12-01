@@ -1,5 +1,5 @@
 <script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
-{% if page.nav == "wiki" %}
+{% if page.nav == "wiki" or page.url == "/" or page.url == "/zh/" %}
 <script src="{{ '/assets/js/wiki-new-badges.js' | relative_url }}" defer></script>
 {% endif %}
 

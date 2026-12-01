@@ -11,10 +11,11 @@ const source = fs.readFileSync(
 const publishedAt = Date.parse("2026-08-27T09:00:00+08:00");
 const lifetime = 72 * 60 * 60 * 1000;
 
-function runBadges(timestamps, now) {
+function runBadges(timestamps, now, news = false) {
   const badges = timestamps.map((timestamp) => ({
     hidden: true,
-    getAttribute: () => timestamp
+    getAttribute: () => timestamp,
+    hasAttribute: (name) => news && name === "data-news"
   }));
   const timers = new Map();
   const documentEvents = {};
@@ -64,6 +65,27 @@ test("hides a post at exactly 72 hours and after expiry", () => {
     const result = runBadges(["2026-08-27T09:00:00+08:00"], publishedAt + age);
     assert.equal(result.badges[0].hidden, true);
     assert.equal(result.timers.size, 0);
+  }
+});
+
+test("keeps all recent news marked for a calendar month in Beijing time", () => {
+  const dates = ["2026-12-01", "2026-12-15", "2026-08-01", "2027-01-10"];
+  const newYear = Date.parse("2027-01-01T00:00:00+08:00");
+  const result = runBadges(dates.map(date => date + "T00:00:00+08:00"), newYear - 1, true);
+  assert.deepEqual(result.badges.map(b => b.hidden), [false, false, true, true]);
+  result.setTime(newYear);
+  result.fireTimer();
+  assert.deepEqual(result.badges.map(b => b.hidden), [true, false, true, true]);
+});
+
+test("clamps month-end news expiry to the last day of a shorter month", () => {
+  for (const [start, end] of [["2027-01-31", "2027-02-28"], ["2028-01-31", "2028-02-29"]]) {
+    const expiry = Date.parse(end + "T00:00:00+08:00");
+    const result = runBadges([start + "T00:00:00+08:00"], expiry - 1, true);
+    assert.equal(result.badges[0].hidden, false);
+    result.setTime(expiry);
+    result.fireTimer();
+    assert.equal(result.badges[0].hidden, true);
   }
 });
 

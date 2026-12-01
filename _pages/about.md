@@ -49,18 +49,8 @@ redirect_from:
 <section class="home-section" id="news" markdown="1">
 
 # 🔥 News
-- *2026.12*: &nbsp; A paper on change detection in remote sensing imagery has been accepted at AAAI 2027 (CCF-A).
-- *2026.08*: &nbsp; A paper on remote sensing scene graph generation is accepted by IEEE TGRS.
-- *2026.08*: &nbsp; A paper is accepted by IEEE JSTARS.
-- *2026.07*: &nbsp; A paper is accepted by IEEE TGRS. 
-- *2026.05*: &nbsp; A paper is accepted by IEEE TGRS. 
-- *2025.12*: &nbsp; One paper is accepted by IEEE TCSVT.
-- *2024.12*: &nbsp; One paper is accepted by The Visual Computer.
-- *2023.05*: &nbsp; One paper on hierarchical SGG (SGoI) is accepted by IJCV.
-- *2022.07*: &nbsp; One paper is accepted by SCIENTIA SINICA Informationis.
-- *2021.07*: &nbsp; One paper on SGG and image captioning is accepted by ICCV 2021.
-- *2020.07*: &nbsp; One paper on hierarchical scene graph generation is accepted by ECCV 2020.
-- *2019.03*: &nbsp; One paper on visual relationship detection is accepted by CVPR 2019.
+
+{% include home-news.html %}
 
 </section>
 
